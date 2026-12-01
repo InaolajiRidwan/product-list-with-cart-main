@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Product list with cart</title>
+    <link rel="stylesheet" href="./output.css" />
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="font-red-hat bg-rose-50 p-10">
+    <div id="container"></div>
+
+    <div
+      id="order-modal"
+      class="hidden fixed inset-0 bg-black/50 z-50 flex items-end sm:items-center justify-center"
+    >
+      <div
+        class="bg-white w-full sm:max-w-md rounded-t-xl sm:rounded-xl p-6 sm:p-8 max-h-[90vh] overflow-y-auto"
+      >
+        <img
+          src="../assets/images/icon-order-confirmed.svg"
+          alt=""
+          class="mb-4"
+        />
+
+        <h2 class="text-3xl font-bold text-rose-950 mb-2">Order Confirmed</h2>
+
+        <p class="text-rose-900/60 mb-6">We hope you enjoy your food!</p>
+
+        <div class="bg-rose-50 rounded-lg p-4">
+          <div id="modal-items"></div>
+
+          <div class="flex justify-between items-center py-4">
+            <p class="text-sm text-rose-950">Order Total</p>
+            <p id="modal-total" class="font-bold text-rose-950"></p>
+          </div>
+        </div>
+
+        <button
+          id="close-modal"
+          class="w-full bg-rose-700 hover:bg-rose-800 text-white font-semibold rounded-full py-3 mt-6 transition-colors cursor-pointer"
+        >
+          Start New Order
+        </button>
+      </div>
+    </div>
+
+    <footer class="attribution text-sm">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by
+      <a href="https://github.com/InaolajiRidwan">Inaolaji A. Ridwan</a>.
+    </footer>
+
+    <script src="./script.js" type="module"></script>
+  </body>
+</html>
